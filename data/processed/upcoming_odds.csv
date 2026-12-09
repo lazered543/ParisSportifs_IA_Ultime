@@ -1,247 +1,228 @@
 sport,commence_time,home_team,away_team,odds_home,odds_draw,odds_away,source
-soccer_argentina_primera_division,2026-12-12T22:00:00Z,Rosario Central,River Plate,4.0,3.2,2.05,the-odds-api
+soccer_argentina_primera_division,2026-12-12T22:00:00Z,Rosario Central,River Plate,4.1,3.15,2.1,the-odds-api
 soccer_belgium_first_div,2026-12-11T19:45:00Z,Genk,Leuven,1.57,4.7,5.3,the-odds-api
 soccer_belgium_first_div,2026-12-12T15:00:00Z,KV Kortrijk,Lommel SK,2.15,3.8,3.15,the-odds-api
-soccer_belgium_first_div,2026-12-12T17:15:00Z,RAAL La Louvière,Royal Antwerp,2.43,3.4,3.05,the-odds-api
-soccer_belgium_first_div,2026-12-12T19:45:00Z,SK Beveren,Cercle Brugge KSV,2.43,3.6,2.88,the-odds-api
+soccer_belgium_first_div,2026-12-12T17:15:00Z,RAAL La Louvière,Royal Antwerp,2.43,3.4,3.0,the-odds-api
+soccer_belgium_first_div,2026-12-12T19:45:00Z,SK Beveren,Cercle Brugge KSV,2.43,3.6,2.86,the-odds-api
 soccer_belgium_first_div,2026-12-12T19:45:00Z,SV Zulte-Waregem,Standard Liege,2.6,3.6,2.7,the-odds-api
-soccer_belgium_first_div,2026-12-13T12:30:00Z,Anderlecht,Charleroi,1.8,3.95,4.3,the-odds-api
-soccer_belgium_first_div,2026-12-13T15:00:00Z,Club Brugge,Westerlo,1.25,7.6,10.5,the-odds-api
+soccer_belgium_first_div,2026-12-13T12:30:00Z,Anderlecht,Charleroi,1.8,3.9,4.3,the-odds-api
+soccer_belgium_first_div,2026-12-13T15:00:00Z,Club Brugge,Westerlo,1.22,8.0,11.0,the-odds-api
 soccer_belgium_first_div,2026-12-13T17:30:00Z,KV Mechelen,Union Saint-Gilloise,7.8,4.75,1.44,the-odds-api
-soccer_belgium_first_div,2026-12-13T18:15:00Z,Gent,Sint Truiden,2.3,3.6,3.2,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,Blackburn Rovers,Norwich City,3.5,3.85,2.16,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,Millwall,Sheffield United,2.64,3.5,2.96,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,Queens Park Rangers,Wolverhampton Wanderers,3.45,3.6,2.28,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,Swansea City,Bolton Wanderers,1.66,4.5,5.4,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,West Bromwich Albion,Cardiff City,1.67,4.6,5.2,the-odds-api
-soccer_efl_champ,2026-12-08T19:45:00Z,Wrexham AFC,Charlton Athletic,1.81,3.85,5.1,the-odds-api
-soccer_efl_champ,2026-12-08T20:00:00Z,Birmingham City,Watford,1.49,4.8,7.6,the-odds-api
-soccer_efl_champ,2026-12-08T20:00:00Z,West Ham United,Middlesbrough,2.48,3.7,3.0,the-odds-api
-soccer_efl_champ,2026-12-09T19:45:00Z,Derby County,Bristol City,2.68,3.5,2.86,the-odds-api
-soccer_efl_champ,2026-12-09T19:45:00Z,Lincoln City,Stoke City,3.4,3.45,2.38,the-odds-api
-soccer_efl_champ,2026-12-09T19:45:00Z,Preston North End,Portsmouth,3.1,3.35,2.62,the-odds-api
-soccer_efl_champ,2026-12-09T20:00:00Z,Southampton,Burnley,1.7,4.6,5.0,the-odds-api
-soccer_efl_champ,2026-12-11T20:00:00Z,Bolton Wanderers,Wrexham AFC,3.0,3.6,2.3,the-odds-api
-soccer_efl_champ,2026-12-12T12:30:00Z,Preston North End,Middlesbrough,6.5,4.75,1.52,the-odds-api
-soccer_efl_champ,2026-12-12T12:30:00Z,Queens Park Rangers,Watford,1.57,4.35,5.5,the-odds-api
-soccer_efl_champ,2026-12-12T12:30:00Z,Stoke City,West Bromwich Albion,2.62,3.4,2.65,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Blackburn Rovers,Derby County,2.15,3.5,3.6,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Cardiff City,Southampton,3.1,4.0,2.16,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Charlton Athletic,Swansea City,3.3,3.5,2.16,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Portsmouth,Birmingham City,3.1,3.5,2.38,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Sheffield United,Burnley,2.0,3.9,3.75,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,West Ham United,Bristol City,1.42,5.0,6.5,the-odds-api
-soccer_efl_champ,2026-12-12T15:00:00Z,Wolverhampton Wanderers,Millwall,1.53,4.4,6.0,the-odds-api
-soccer_efl_champ,2026-12-13T14:00:00Z,Lincoln City,Norwich City,3.8,3.75,2.02,the-odds-api
-soccer_epl,2026-12-12T15:00:00Z,Fulham,Brentford,3.2,3.6,2.4,the-odds-api
-soccer_epl,2026-12-12T15:00:00Z,Ipswich Town,Newcastle United,3.7,3.8,2.12,the-odds-api
-soccer_epl,2026-12-12T15:00:00Z,Liverpool,Leeds United,1.88,4.0,4.4,the-odds-api
-soccer_epl,2026-12-12T17:30:00Z,Manchester City,Chelsea,1.6,4.9,5.6,the-odds-api
-soccer_epl,2026-12-13T14:00:00Z,Arsenal,Bournemouth,1.64,4.25,6.2,the-odds-api
-soccer_epl,2026-12-13T14:00:00Z,Brighton and Hove Albion,Everton,1.73,4.2,5.2,the-odds-api
+soccer_belgium_first_div,2026-12-13T18:15:00Z,Gent,Sint Truiden,2.3,3.6,3.1,the-odds-api
+soccer_efl_champ,2026-12-09T19:45:00Z,Derby County,Bristol City,2.8,3.45,2.8,the-odds-api
+soccer_efl_champ,2026-12-09T19:45:00Z,Lincoln City,Stoke City,3.4,3.4,2.4,the-odds-api
+soccer_efl_champ,2026-12-09T19:45:00Z,Preston North End,Portsmouth,3.0,3.25,2.72,the-odds-api
+soccer_efl_champ,2026-12-09T20:00:00Z,Southampton,Burnley,1.66,4.5,5.6,the-odds-api
+soccer_efl_champ,2026-12-11T20:00:00Z,Bolton Wanderers,Wrexham AFC,2.8,3.55,2.68,the-odds-api
+soccer_efl_champ,2026-12-12T12:30:00Z,Preston North End,Middlesbrough,6.4,4.9,1.52,the-odds-api
+soccer_efl_champ,2026-12-12T12:30:00Z,Queens Park Rangers,Watford,1.56,4.5,6.4,the-odds-api
+soccer_efl_champ,2026-12-12T12:30:00Z,Stoke City,West Bromwich Albion,2.84,3.25,2.65,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Blackburn Rovers,Derby County,2.15,3.55,3.55,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Cardiff City,Southampton,3.1,4.2,2.16,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Charlton Athletic,Swansea City,3.4,3.55,2.16,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Portsmouth,Birmingham City,3.0,3.3,2.42,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Sheffield United,Burnley,1.85,3.9,4.2,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,West Ham United,Bristol City,1.42,5.1,7.4,the-odds-api
+soccer_efl_champ,2026-12-12T15:00:00Z,Wolverhampton Wanderers,Millwall,1.53,4.7,7.2,the-odds-api
+soccer_efl_champ,2026-12-13T14:00:00Z,Lincoln City,Norwich City,3.8,3.75,2.06,the-odds-api
+soccer_epl,2026-12-12T15:00:00Z,Fulham,Brentford,3.3,3.6,2.38,the-odds-api
+soccer_epl,2026-12-12T15:00:00Z,Ipswich Town,Newcastle United,3.8,3.75,2.12,the-odds-api
+soccer_epl,2026-12-12T15:00:00Z,Liverpool,Leeds United,1.87,4.0,4.5,the-odds-api
+soccer_epl,2026-12-12T17:30:00Z,Manchester City,Chelsea,1.62,5.0,5.4,the-odds-api
+soccer_epl,2026-12-13T14:00:00Z,Arsenal,Bournemouth,1.66,4.25,6.0,the-odds-api
+soccer_epl,2026-12-13T14:00:00Z,Brighton and Hove Albion,Everton,1.73,4.1,5.2,the-odds-api
 soccer_epl,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,3.35,3.25,2.5,the-odds-api
-soccer_epl,2026-12-13T16:30:00Z,Coventry City,Aston Villa,3.8,3.95,2.0,the-odds-api
-soccer_epl,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,3.45,4.0,2.14,the-odds-api
-soccer_epl,2026-12-14T20:00:00Z,Hull City,Tottenham Hotspur,4.7,4.0,1.83,the-odds-api
-soccer_epl,2026-12-19T12:30:00Z,Brentford,Newcastle United,1.85,4.2,4.0,the-odds-api
+soccer_epl,2026-12-13T16:30:00Z,Coventry City,Aston Villa,3.9,3.95,2.0,the-odds-api
+soccer_epl,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,3.4,3.95,2.18,the-odds-api
+soccer_epl,2026-12-14T20:00:00Z,Hull City,Tottenham Hotspur,4.8,3.95,1.82,the-odds-api
+soccer_epl,2026-12-19T12:30:00Z,Brentford,Newcastle United,1.83,4.2,4.0,the-odds-api
 soccer_epl,2026-12-19T15:00:00Z,Bournemouth,Coventry City,1.47,4.9,7.0,the-odds-api
-soccer_epl,2026-12-19T15:00:00Z,Leeds United,Fulham,1.92,3.65,4.1,the-odds-api
-soccer_epl,2026-12-19T15:00:00Z,Manchester City,Hull City,1.21,8.5,15.5,the-odds-api
-soccer_epl,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,1.81,4.0,4.2,the-odds-api
-soccer_epl,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,1.4,5.2,8.4,the-odds-api
-soccer_epl,2026-12-20T14:00:00Z,Nottingham Forest,Everton,2.12,3.45,3.85,the-odds-api
-soccer_epl,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,2.18,3.45,3.55,the-odds-api
+soccer_epl,2026-12-19T15:00:00Z,Leeds United,Fulham,1.96,3.65,4.2,the-odds-api
+soccer_epl,2026-12-19T15:00:00Z,Manchester City,Hull City,1.21,8.5,15.0,the-odds-api
+soccer_epl,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,1.82,4.1,4.2,the-odds-api
+soccer_epl,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,1.4,5.5,8.2,the-odds-api
+soccer_epl,2026-12-20T14:00:00Z,Nottingham Forest,Everton,2.12,3.45,3.8,the-odds-api
+soccer_epl,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,2.18,3.45,3.6,the-odds-api
 soccer_epl,2026-12-20T16:30:00Z,Arsenal,Manchester United,1.48,4.8,7.0,the-odds-api
-soccer_epl,2026-12-21T20:00:00Z,Chelsea,Aston Villa,2.0,3.95,3.55,the-odds-api
-soccer_france_ligue_one,2026-12-11T19:45:00Z,Auxerre,Toulouse,4.3,3.8,1.9,the-odds-api
-soccer_france_ligue_one,2026-12-12T16:15:00Z,Paris Saint Germain,Paris FC,1.48,5.6,7.0,the-odds-api
-soccer_france_ligue_one,2026-12-12T19:45:00Z,Angers,Strasbourg,4.3,3.95,1.87,the-odds-api
-soccer_france_ligue_one,2026-12-12T19:45:00Z,Brest,Troyes,1.8,3.95,4.8,the-odds-api
-soccer_france_ligue_one,2026-12-12T19:45:00Z,Le Havre,Le Mans FC,2.8,3.55,2.66,the-odds-api
-soccer_france_ligue_one,2026-12-12T19:45:00Z,Nice,RC Lens,2.48,3.7,2.9,the-odds-api
-soccer_france_ligue_one,2026-12-13T14:00:00Z,Lorient,Lille,3.15,3.2,2.6,the-odds-api
-soccer_france_ligue_one,2026-12-13T16:15:00Z,Rennes,AS Monaco,2.52,3.75,2.82,the-odds-api
-soccer_france_ligue_one,2026-12-13T19:45:00Z,Lyon,Marseille,2.16,3.75,3.4,the-odds-api
+soccer_epl,2026-12-21T20:00:00Z,Chelsea,Aston Villa,1.99,4.0,3.55,the-odds-api
+soccer_france_ligue_one,2026-12-11T19:45:00Z,Auxerre,Toulouse,4.3,3.8,1.91,the-odds-api
+soccer_france_ligue_one,2026-12-12T16:15:00Z,Paris Saint Germain,Paris FC,1.48,5.5,7.2,the-odds-api
+soccer_france_ligue_one,2026-12-12T19:45:00Z,Angers,Strasbourg,4.0,3.9,1.92,the-odds-api
+soccer_france_ligue_one,2026-12-12T19:45:00Z,Brest,Troyes,1.8,3.9,4.8,the-odds-api
+soccer_france_ligue_one,2026-12-12T19:45:00Z,Le Havre,Le Mans FC,2.9,3.55,2.64,the-odds-api
+soccer_france_ligue_one,2026-12-12T19:45:00Z,Nice,RC Lens,2.44,3.75,2.98,the-odds-api
+soccer_france_ligue_one,2026-12-13T14:00:00Z,Lorient,Lille,3.1,3.25,2.58,the-odds-api
+soccer_france_ligue_one,2026-12-13T16:15:00Z,Rennes,AS Monaco,2.54,3.8,2.82,the-odds-api
+soccer_france_ligue_one,2026-12-13T19:45:00Z,Lyon,Marseille,2.16,3.8,3.4,the-odds-api
 soccer_france_ligue_two,2026-12-11T19:00:00Z,Boulogne,Rodez AF,2.28,3.4,3.1,the-odds-api
-soccer_france_ligue_two,2026-12-11T19:00:00Z,Guingamp,Dijon,2.2,3.6,3.3,the-odds-api
-soccer_france_ligue_two,2026-12-11T19:00:00Z,Nancy,Clermont,1.55,4.33,6.8,the-odds-api
-soccer_france_ligue_two,2026-12-11T19:00:00Z,Nantes,Annecy FC,1.57,4.1,6.0,the-odds-api
+soccer_france_ligue_two,2026-12-11T19:00:00Z,Guingamp,Dijon,2.2,3.7,3.3,the-odds-api
+soccer_france_ligue_two,2026-12-11T19:00:00Z,Nancy,Clermont,1.52,4.33,7.2,the-odds-api
+soccer_france_ligue_two,2026-12-11T19:00:00Z,Nantes,Annecy FC,1.58,4.2,5.8,the-odds-api
 soccer_france_ligue_two,2026-12-11T19:00:00Z,Stade Lavallois,USL Dunkerque,2.3,3.6,3.15,the-odds-api
-soccer_france_ligue_two,2026-12-12T13:00:00Z,Pau FC,Saint Etienne,4.4,3.75,1.8,the-odds-api
-soccer_france_ligue_two,2026-12-12T13:00:00Z,Red Star,Grenoble,1.62,3.9,5.5,the-odds-api
-soccer_france_ligue_two,2026-12-12T19:00:00Z,Metz,Stade de Reims,2.75,3.5,2.55,the-odds-api
+soccer_france_ligue_two,2026-12-12T13:00:00Z,Pau FC,Saint Etienne,4.3,3.8,1.8,the-odds-api
+soccer_france_ligue_two,2026-12-12T13:00:00Z,Red Star,Grenoble,1.62,4.0,5.8,the-odds-api
+soccer_france_ligue_two,2026-12-12T19:00:00Z,Metz,Stade de Reims,2.75,3.55,2.58,the-odds-api
 soccer_france_ligue_two,2026-12-14T19:45:00Z,Sochaux,Montpellier,3.6,3.4,2.05,the-odds-api
-soccer_germany_bundesliga,2026-12-11T19:30:00Z,Hamburger SV,FC Schalke 04,2.38,3.7,3.1,the-odds-api
-soccer_germany_bundesliga,2026-12-12T14:30:00Z,1. FC Köln,RB Leipzig,3.8,4.3,1.94,the-odds-api
-soccer_germany_bundesliga,2026-12-12T14:30:00Z,Borussia Dortmund,Augsburg,1.55,5.2,5.9,the-odds-api
-soccer_germany_bundesliga,2026-12-12T14:30:00Z,SC Paderborn,Elversberg,2.4,3.95,2.96,the-odds-api
-soccer_germany_bundesliga,2026-12-12T14:30:00Z,VfB Stuttgart,Union Berlin,1.42,5.9,7.5,the-odds-api
+soccer_germany_bundesliga,2026-12-11T19:30:00Z,Hamburger SV,FC Schalke 04,2.38,3.7,3.15,the-odds-api
+soccer_germany_bundesliga,2026-12-12T14:30:00Z,1. FC Köln,RB Leipzig,3.8,4.3,1.96,the-odds-api
+soccer_germany_bundesliga,2026-12-12T14:30:00Z,Borussia Dortmund,Augsburg,1.55,5.3,5.9,the-odds-api
+soccer_germany_bundesliga,2026-12-12T14:30:00Z,SC Paderborn,Elversberg,2.4,4.0,2.92,the-odds-api
+soccer_germany_bundesliga,2026-12-12T14:30:00Z,VfB Stuttgart,Union Berlin,1.41,5.9,7.5,the-odds-api
 soccer_germany_bundesliga,2026-12-12T17:30:00Z,Borussia Monchengladbach,Eintracht Frankfurt,2.96,4.1,2.34,the-odds-api
-soccer_germany_bundesliga,2026-12-13T14:30:00Z,FSV Mainz 05,SC Freiburg,2.5,3.75,2.94,the-odds-api
-soccer_germany_bundesliga,2026-12-13T16:30:00Z,TSG Hoffenheim,Bayern Munich,5.5,5.3,1.54,the-odds-api
-soccer_germany_bundesliga,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,3.85,4.5,1.9,the-odds-api
-soccer_germany_bundesliga,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,1.27,7.5,10.0,the-odds-api
-soccer_germany_bundesliga,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,1.88,4.4,3.75,the-odds-api
+soccer_germany_bundesliga,2026-12-13T14:30:00Z,FSV Mainz 05,SC Freiburg,2.52,3.75,2.9,the-odds-api
+soccer_germany_bundesliga,2026-12-13T16:30:00Z,TSG Hoffenheim,Bayern Munich,4.7,5.0,1.67,the-odds-api
+soccer_germany_bundesliga,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,3.85,4.5,1.91,the-odds-api
+soccer_germany_bundesliga,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,1.27,8.0,11.5,the-odds-api
+soccer_germany_bundesliga,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,1.87,4.4,3.75,the-odds-api
 soccer_germany_bundesliga,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,1.53,5.2,5.5,the-odds-api
-soccer_germany_bundesliga,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,2.02,4.0,3.6,the-odds-api
+soccer_germany_bundesliga,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,2.05,4.0,3.6,the-odds-api
 soccer_germany_bundesliga,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,1.83,4.1,4.0,the-odds-api
-soccer_germany_bundesliga,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,2.25,4.2,2.88,the-odds-api
+soccer_germany_bundesliga,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,2.2,4.2,2.88,the-odds-api
 soccer_germany_bundesliga,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,2.12,4.0,3.1,the-odds-api
 soccer_germany_bundesliga,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,3.5,4.2,1.95,the-odds-api
-soccer_germany_bundesliga,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,2.42,3.85,2.88,the-odds-api
-soccer_germany_bundesliga2,2026-12-11T17:30:00Z,1. FC Magdeburg,1. FC Nürnberg,2.0,4.1,3.4,the-odds-api
-soccer_germany_bundesliga2,2026-12-11T17:30:00Z,Arminia Bielefeld,1. FC Kaiserslautern,2.05,3.5,3.85,the-odds-api
+soccer_germany_bundesliga,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,2.4,3.85,2.88,the-odds-api
+soccer_germany_bundesliga2,2026-12-11T17:30:00Z,1. FC Magdeburg,1. FC Nürnberg,2.0,4.1,3.5,the-odds-api
+soccer_germany_bundesliga2,2026-12-11T17:30:00Z,Arminia Bielefeld,1. FC Kaiserslautern,2.05,3.5,3.8,the-odds-api
 soccer_germany_bundesliga2,2026-12-12T12:00:00Z,Eintracht Braunschweig,Karlsruher SC,2.07,3.85,3.4,the-odds-api
-soccer_germany_bundesliga2,2026-12-12T12:00:00Z,Hertha Berlin,SV Darmstadt 98,1.38,5.9,8.4,the-odds-api
-soccer_germany_bundesliga2,2026-12-12T12:00:00Z,Holstein Kiel,Hannover 96,2.55,3.7,2.66,the-odds-api
+soccer_germany_bundesliga2,2026-12-12T12:00:00Z,Hertha Berlin,SV Darmstadt 98,1.38,6.0,8.4,the-odds-api
+soccer_germany_bundesliga2,2026-12-12T12:00:00Z,Holstein Kiel,Hannover 96,2.55,3.75,2.68,the-odds-api
 soccer_germany_bundesliga2,2026-12-12T19:30:00Z,Dynamo Dresden,FC Energie Cottbus,1.76,4.4,4.1,the-odds-api
-soccer_germany_bundesliga2,2026-12-13T12:30:00Z,Greuther Fürth,VfL Wolfsburg,4.0,4.1,1.89,the-odds-api
+soccer_germany_bundesliga2,2026-12-13T12:30:00Z,Greuther Fürth,VfL Wolfsburg,4.0,4.1,1.9,the-odds-api
 soccer_germany_bundesliga2,2026-12-13T12:30:00Z,VfL Bochum,1. FC Heidenheim,2.25,3.95,3.0,the-odds-api
 soccer_germany_bundesliga2,2026-12-13T12:30:00Z,VfL Osnabrück,FC St. Pauli,3.6,3.65,2.05,the-odds-api
-soccer_italy_serie_a,2026-12-11T19:45:00Z,Udinese,Frosinone,3.3,4.0,2.2,the-odds-api
-soccer_italy_serie_a,2026-12-12T14:00:00Z,Cagliari,Venezia,2.68,3.4,2.96,the-odds-api
-soccer_italy_serie_a,2026-12-12T17:00:00Z,Lecce,Sassuolo,2.74,3.55,2.78,the-odds-api
+soccer_italy_serie_a,2026-12-11T19:45:00Z,Udinese,Frosinone,3.4,4.0,2.18,the-odds-api
+soccer_italy_serie_a,2026-12-12T14:00:00Z,Cagliari,Venezia,2.76,3.4,2.9,the-odds-api
+soccer_italy_serie_a,2026-12-12T17:00:00Z,Lecce,Sassuolo,2.72,3.55,2.78,the-odds-api
 soccer_italy_serie_a,2026-12-12T19:45:00Z,Como,Bologna,1.63,4.2,6.2,the-odds-api
-soccer_italy_serie_a,2026-12-13T11:30:00Z,Lazio,AS Roma,3.75,3.7,2.15,the-odds-api
-soccer_italy_serie_a,2026-12-13T14:00:00Z,Inter Milan,Torino,1.26,7.2,12.0,the-odds-api
-soccer_italy_serie_a,2026-12-13T17:00:00Z,Parma,Fiorentina,5.5,4.2,1.69,the-odds-api
-soccer_italy_serie_a,2026-12-13T19:45:00Z,Napoli,AC Milan,2.36,3.5,3.35,the-odds-api
-soccer_italy_serie_a,2026-12-14T17:30:00Z,Atalanta BC,Genoa,1.86,3.95,4.3,the-odds-api
-soccer_italy_serie_a,2026-12-14T19:45:00Z,Juventus,Monza,1.44,5.1,8.0,the-odds-api
-soccer_italy_serie_a,2026-12-18T17:30:00Z,Frosinone,Lazio,2.8,4.1,2.38,the-odds-api
+soccer_italy_serie_a,2026-12-13T11:30:00Z,Lazio,AS Roma,3.8,3.7,2.12,the-odds-api
+soccer_italy_serie_a,2026-12-13T14:00:00Z,Inter Milan,Torino,1.26,7.4,12.5,the-odds-api
+soccer_italy_serie_a,2026-12-13T17:00:00Z,Parma,Fiorentina,5.8,4.3,1.67,the-odds-api
+soccer_italy_serie_a,2026-12-13T19:45:00Z,Napoli,AC Milan,2.34,3.5,3.35,the-odds-api
+soccer_italy_serie_a,2026-12-14T17:30:00Z,Atalanta BC,Genoa,1.84,3.95,4.3,the-odds-api
+soccer_italy_serie_a,2026-12-14T19:45:00Z,Juventus,Monza,1.44,5.1,8.2,the-odds-api
+soccer_italy_serie_a,2026-12-18T17:30:00Z,Frosinone,Lazio,2.8,4.2,2.4,the-odds-api
 soccer_italy_serie_a,2026-12-18T19:45:00Z,Lecce,Inter Milan,9.0,6.0,1.34,the-odds-api
 soccer_italy_serie_a,2026-12-19T14:00:00Z,Sassuolo,Parma,1.81,4.0,4.4,the-odds-api
 soccer_italy_serie_a,2026-12-19T17:00:00Z,AC Milan,Como,2.7,3.6,2.6,the-odds-api
-soccer_italy_serie_a,2026-12-19T19:45:00Z,AS Roma,Juventus,2.0,3.7,3.9,the-odds-api
-soccer_italy_serie_a,2026-12-20T11:30:00Z,Fiorentina,Bologna,2.4,3.3,3.0,the-odds-api
+soccer_italy_serie_a,2026-12-19T19:45:00Z,AS Roma,Juventus,2.0,3.7,3.95,the-odds-api
+soccer_italy_serie_a,2026-12-20T11:30:00Z,Fiorentina,Bologna,2.38,3.3,3.0,the-odds-api
 soccer_italy_serie_a,2026-12-20T14:00:00Z,Torino,Cagliari,2.1,3.4,3.75,the-odds-api
 soccer_italy_serie_a,2026-12-20T14:00:00Z,Venezia,Monza,2.3,3.5,3.0,the-odds-api
 soccer_italy_serie_a,2026-12-20T17:00:00Z,Genoa,Udinese,2.2,3.4,3.4,the-odds-api
 soccer_italy_serie_a,2026-12-20T19:45:00Z,Atalanta BC,Napoli,3.0,3.75,2.2,the-odds-api
-soccer_italy_serie_b,2026-12-08T11:30:00Z,Benevento,Padova,1.56,4.4,6.8,the-odds-api
-soccer_italy_serie_b,2026-12-08T14:00:00Z,Carrarese,Pisa,2.66,3.3,3.0,the-odds-api
-soccer_italy_serie_b,2026-12-08T14:00:00Z,Vicenza,Mantova,3.65,3.6,2.2,the-odds-api
-soccer_italy_serie_b,2026-12-08T16:15:00Z,Ascoli,Juve Stabia,1.89,3.75,4.5,the-odds-api
-soccer_italy_serie_b,2026-12-08T18:30:00Z,Sampdoria,Modena,3.8,3.35,2.24,the-odds-api
-soccer_italy_serie_b,2026-12-09T18:00:00Z,Hellas Verona,Avellino,1.79,3.8,5.0,the-odds-api
-soccer_italy_serie_b,2026-12-09T19:00:00Z,Arezzo,Cesena FC,3.1,3.25,2.5,the-odds-api
-soccer_italy_serie_b,2026-12-09T19:00:00Z,Empoli,Südtirol,2.56,3.2,3.0,the-odds-api
-soccer_italy_serie_b,2026-12-09T19:00:00Z,Palermo,Cremonese,1.9,3.85,4.1,the-odds-api
-soccer_italy_serie_b,2026-12-09T19:00:00Z,US Catanzaro 1929,Virtus Entella,2.28,3.25,3.65,the-odds-api
-soccer_italy_serie_b,2026-12-12T14:00:00Z,Juve Stabia,Padova,2.1,3.4,3.5,the-odds-api
-soccer_italy_serie_b,2026-12-12T14:00:00Z,Mantova,Benevento,2.4,3.4,2.8,the-odds-api
-soccer_italy_serie_b,2026-12-12T14:00:00Z,Pisa,Ascoli,1.95,3.6,4.1,the-odds-api
-soccer_italy_serie_b,2026-12-12T16:15:00Z,Cesena FC,Palermo,3.75,3.75,1.97,the-odds-api
-soccer_italy_serie_b,2026-12-12T18:30:00Z,Sampdoria,Vicenza,1.85,3.5,4.0,the-odds-api
-soccer_italy_serie_b,2026-12-13T14:00:00Z,Cremonese,Carrarese,1.88,3.5,4.5,the-odds-api
-soccer_italy_serie_b,2026-12-13T14:00:00Z,Südtirol,Hellas Verona,3.7,3.35,2.1,the-odds-api
-soccer_italy_serie_b,2026-12-13T14:00:00Z,Virtus Entella,Arezzo,1.92,3.3,4.4,the-odds-api
+soccer_italy_serie_b,2026-12-09T18:00:00Z,Hellas Verona,Avellino,1.8,3.85,5.0,the-odds-api
+soccer_italy_serie_b,2026-12-09T19:00:00Z,Arezzo,Cesena FC,3.2,3.2,2.56,the-odds-api
+soccer_italy_serie_b,2026-12-09T19:00:00Z,Empoli,Südtirol,2.52,3.2,3.35,the-odds-api
+soccer_italy_serie_b,2026-12-09T19:00:00Z,Palermo,Cremonese,1.86,4.0,4.5,the-odds-api
+soccer_italy_serie_b,2026-12-09T19:00:00Z,US Catanzaro 1929,Virtus Entella,2.18,3.35,3.95,the-odds-api
+soccer_italy_serie_b,2026-12-12T14:00:00Z,Juve Stabia,Padova,2.07,3.4,3.75,the-odds-api
+soccer_italy_serie_b,2026-12-12T14:00:00Z,Mantova,Benevento,2.2,3.4,3.3,the-odds-api
+soccer_italy_serie_b,2026-12-12T14:00:00Z,Pisa,Ascoli,1.88,3.6,4.1,the-odds-api
+soccer_italy_serie_b,2026-12-12T16:15:00Z,Cesena FC,Palermo,3.75,3.8,1.97,the-odds-api
+soccer_italy_serie_b,2026-12-12T18:30:00Z,Sampdoria,Vicenza,1.85,3.5,4.25,the-odds-api
+soccer_italy_serie_b,2026-12-13T14:00:00Z,Cremonese,Carrarese,1.88,3.6,4.5,the-odds-api
+soccer_italy_serie_b,2026-12-13T14:00:00Z,Südtirol,Hellas Verona,3.7,3.35,2.15,the-odds-api
+soccer_italy_serie_b,2026-12-13T14:00:00Z,Virtus Entella,Arezzo,1.92,3.4,4.5,the-odds-api
 soccer_italy_serie_b,2026-12-13T16:15:00Z,Avellino,Empoli,1.9,3.5,4.0,the-odds-api
-soccer_italy_serie_b,2026-12-13T18:30:00Z,Modena,US Catanzaro 1929,1.45,4.4,6.4,the-odds-api
+soccer_italy_serie_b,2026-12-13T18:30:00Z,Modena,US Catanzaro 1929,1.48,4.5,6.4,the-odds-api
+soccer_mexico_ligamx,2026-12-11T02:00:00Z,Cruz Azul,Guadalajara,2.2,3.7,3.45,the-odds-api
+soccer_mexico_ligamx,2026-12-14T02:07:00Z,Guadalajara,Cruz Azul,2.15,3.2,3.4,the-odds-api
 soccer_netherlands_eredivisie,2026-12-12T15:30:00Z,FC Utrecht,Fortuna Sittard,1.7,4.3,4.6,the-odds-api
-soccer_netherlands_eredivisie,2026-12-12T17:45:00Z,Heerenveen,Go Ahead Eagles,1.73,4.5,4.33,the-odds-api
-soccer_netherlands_eredivisie,2026-12-12T20:00:00Z,FC Zwolle,Excelsior,2.38,3.6,2.9,the-odds-api
-soccer_netherlands_eredivisie,2026-12-13T11:15:00Z,PSV Eindhoven,SC Telstar,1.15,11.5,18.0,the-odds-api
-soccer_netherlands_eredivisie,2026-12-13T13:30:00Z,Groningen,Feyenoord,3.6,4.2,1.98,the-odds-api
-soccer_netherlands_eredivisie,2026-12-13T13:30:00Z,Willem II,ADO Den Haag,2.95,3.65,2.38,the-odds-api
-soccer_netherlands_eredivisie,2026-12-13T15:45:00Z,AZ Alkmaar,NEC Nijmegen,1.63,4.6,5.1,the-odds-api
-soccer_netherlands_eredivisie,2026-12-13T19:00:00Z,Ajax,SC Cambuur,1.31,6.6,9.5,the-odds-api
-soccer_portugal_primeira_liga,2026-12-11T20:15:00Z,Académico de Viseu,Arouca,2.8,3.4,2.7,the-odds-api
-soccer_portugal_primeira_liga,2026-12-12T15:30:00Z,Estoril,Santa Clara,2.9,3.3,2.5,the-odds-api
-soccer_portugal_primeira_liga,2026-12-12T18:00:00Z,CS Maritimo,Rio Ave FC,2.17,3.4,3.7,the-odds-api
-soccer_portugal_primeira_liga,2026-12-12T20:30:00Z,Gil Vicente,Sporting Lisbon,5.5,4.1,1.69,the-odds-api
-soccer_portugal_primeira_liga,2026-12-13T15:30:00Z,Casa Pia,Nacional,2.45,3.25,3.3,the-odds-api
-soccer_portugal_primeira_liga,2026-12-13T15:30:00Z,Moreirense FC,Famalicão,3.4,3.35,2.26,the-odds-api
-soccer_portugal_primeira_liga,2026-12-13T18:00:00Z,Vitória SC,Alverca,2.02,3.6,4.0,the-odds-api
-soccer_portugal_primeira_liga,2026-12-13T20:30:00Z,FC Porto,CF Estrela,1.22,7.5,17.0,the-odds-api
-soccer_portugal_primeira_liga,2026-12-14T20:15:00Z,Benfica,Braga,1.47,4.5,6.5,the-odds-api
-soccer_spain_la_liga,2026-12-11T20:00:00Z,Elche CF,Sevilla,3.8,3.6,2.12,the-odds-api
-soccer_spain_la_liga,2026-12-12T13:00:00Z,Levante,Alavés,2.76,3.5,2.8,the-odds-api
-soccer_spain_la_liga,2026-12-12T15:15:00Z,Villarreal,Rayo Vallecano,1.7,4.4,5.0,the-odds-api
-soccer_spain_la_liga,2026-12-12T17:30:00Z,Málaga,Barcelona,17.01,12.0,1.18,the-odds-api
-soccer_spain_la_liga,2026-12-12T20:00:00Z,Real Betis,Real Racing Club de Santander,1.42,5.8,7.0,the-odds-api
-soccer_spain_la_liga,2026-12-13T13:00:00Z,Atlético Madrid,Valencia,1.35,5.7,10.5,the-odds-api
-soccer_spain_la_liga,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,3.55,3.45,2.3,the-odds-api
-soccer_spain_la_liga,2026-12-13T17:30:00Z,Real Sociedad,Getafe,1.61,4.2,6.2,the-odds-api
-soccer_spain_la_liga,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,1.18,10.0,18.0,the-odds-api
-soccer_spain_la_liga,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,2.72,3.2,2.86,the-odds-api
-soccer_spain_la_liga,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,1.53,4.6,6.0,the-odds-api
-soccer_spain_la_liga,2026-12-19T15:15:00Z,Valencia,Espanyol,2.24,3.4,3.4,the-odds-api
-soccer_spain_la_liga,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,2.82,3.65,2.42,the-odds-api
-soccer_spain_la_liga,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,1.17,11.0,17.0,the-odds-api
+soccer_netherlands_eredivisie,2026-12-12T17:45:00Z,Heerenveen,Go Ahead Eagles,1.73,4.6,4.33,the-odds-api
+soccer_netherlands_eredivisie,2026-12-12T20:00:00Z,FC Zwolle,Excelsior,2.38,3.6,3.0,the-odds-api
+soccer_netherlands_eredivisie,2026-12-13T11:15:00Z,PSV Eindhoven,SC Telstar,1.14,11.0,18.5,the-odds-api
+soccer_netherlands_eredivisie,2026-12-13T13:30:00Z,Groningen,Feyenoord,3.45,4.3,1.99,the-odds-api
+soccer_netherlands_eredivisie,2026-12-13T13:30:00Z,Willem II,ADO Den Haag,2.85,3.65,2.4,the-odds-api
+soccer_netherlands_eredivisie,2026-12-13T15:45:00Z,AZ Alkmaar,NEC Nijmegen,1.63,4.7,4.8,the-odds-api
+soccer_netherlands_eredivisie,2026-12-13T19:00:00Z,Ajax,SC Cambuur,1.35,6.2,8.5,the-odds-api
+soccer_netherlands_eredivisie,2026-12-18T19:00:00Z,SC Telstar,Willem II,1.73,4.0,4.35,the-odds-api
+soccer_portugal_primeira_liga,2026-12-11T20:15:00Z,Académico de Viseu,Arouca,2.75,3.4,2.7,the-odds-api
+soccer_portugal_primeira_liga,2026-12-12T15:30:00Z,Estoril,Santa Clara,2.98,3.3,2.5,the-odds-api
+soccer_portugal_primeira_liga,2026-12-12T18:00:00Z,CS Maritimo,Rio Ave FC,2.18,3.4,3.4,the-odds-api
+soccer_portugal_primeira_liga,2026-12-12T20:30:00Z,Gil Vicente,Sporting Lisbon,5.1,4.1,1.7,the-odds-api
+soccer_portugal_primeira_liga,2026-12-13T15:30:00Z,Casa Pia,Nacional,2.45,3.3,3.35,the-odds-api
+soccer_portugal_primeira_liga,2026-12-13T15:30:00Z,Moreirense FC,Famalicão,3.35,3.35,2.25,the-odds-api
+soccer_portugal_primeira_liga,2026-12-13T18:00:00Z,Vitória SC,Alverca,2.06,3.55,4.0,the-odds-api
+soccer_portugal_primeira_liga,2026-12-13T20:30:00Z,FC Porto,CF Estrela,1.22,7.5,17.5,the-odds-api
+soccer_portugal_primeira_liga,2026-12-14T20:15:00Z,Benfica,Braga,1.48,4.7,6.8,the-odds-api
+soccer_spain_la_liga,2026-12-11T20:00:00Z,Elche CF,Sevilla,3.95,3.65,2.1,the-odds-api
+soccer_spain_la_liga,2026-12-12T13:00:00Z,Levante,Alavés,2.82,3.5,2.68,the-odds-api
+soccer_spain_la_liga,2026-12-12T15:15:00Z,Villarreal,Rayo Vallecano,1.72,4.33,5.0,the-odds-api
+soccer_spain_la_liga,2026-12-12T17:30:00Z,Málaga,Barcelona,17.5,12.5,1.15,the-odds-api
+soccer_spain_la_liga,2026-12-12T20:00:00Z,Real Betis,Real Racing Club de Santander,1.42,5.9,7.2,the-odds-api
+soccer_spain_la_liga,2026-12-13T13:00:00Z,Atlético Madrid,Valencia,1.35,5.8,10.5,the-odds-api
+soccer_spain_la_liga,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,3.5,3.45,2.32,the-odds-api
+soccer_spain_la_liga,2026-12-13T17:30:00Z,Real Sociedad,Getafe,1.63,4.3,6.2,the-odds-api
+soccer_spain_la_liga,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,1.18,9.8,17.5,the-odds-api
+soccer_spain_la_liga,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,2.62,3.2,2.98,the-odds-api
+soccer_spain_la_liga,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,1.53,4.7,6.0,the-odds-api
+soccer_spain_la_liga,2026-12-19T15:15:00Z,Valencia,Espanyol,2.2,3.4,3.4,the-odds-api
+soccer_spain_la_liga,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,2.85,3.65,2.42,the-odds-api
+soccer_spain_la_liga,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,1.18,11.0,16.0,the-odds-api
 soccer_spain_la_liga,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,1.64,4.1,5.5,the-odds-api
 soccer_spain_la_liga,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,4.4,3.6,1.93,the-odds-api
 soccer_spain_la_liga,2026-12-20T17:30:00Z,Alavés,Elche CF,1.8,3.75,4.8,the-odds-api
-soccer_spain_la_liga,2026-12-20T17:30:00Z,Getafe,Levante,2.36,3.4,3.25,the-odds-api
-soccer_spain_la_liga,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,8.6,6.0,1.36,the-odds-api
-soccer_spain_la_liga,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,2.08,3.7,3.5,the-odds-api
-soccer_spain_segunda_division,2026-12-09T20:00:00Z,Andorra CF,Mallorca,2.48,3.3,3.0,the-odds-api
-soccer_spain_segunda_division,2026-12-09T20:00:00Z,CD Castellón,SD Eibar,1.61,4.2,5.4,the-odds-api
-soccer_spain_segunda_division,2026-12-09T20:00:00Z,Granada CF,Tenerife,1.95,3.4,4.3,the-odds-api
-soccer_spain_segunda_division,2026-12-11T19:30:00Z,Almería,Albacete,1.75,3.9,4.8,the-odds-api
+soccer_spain_la_liga,2026-12-20T17:30:00Z,Getafe,Levante,2.38,3.4,3.3,the-odds-api
+soccer_spain_la_liga,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,8.6,5.9,1.36,the-odds-api
+soccer_spain_la_liga,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,2.1,3.7,3.5,the-odds-api
+soccer_spain_segunda_division,2026-12-09T20:00:00Z,Andorra CF,Mallorca,2.76,3.3,2.9,the-odds-api
+soccer_spain_segunda_division,2026-12-09T20:00:00Z,CD Castellón,SD Eibar,1.64,4.2,5.9,the-odds-api
+soccer_spain_segunda_division,2026-12-09T20:00:00Z,Granada CF,Tenerife,2.0,3.45,4.5,the-odds-api
+soccer_spain_segunda_division,2026-12-11T19:30:00Z,Almería,Albacete,1.75,4.1,4.8,the-odds-api
 soccer_spain_segunda_division,2026-12-12T13:00:00Z,Leganés,AD Ceuta FC,1.85,3.6,4.3,the-odds-api
-soccer_spain_segunda_division,2026-12-12T15:15:00Z,Cádiz CF,Sabadell FC,2.8,3.0,2.5,the-odds-api
+soccer_spain_segunda_division,2026-12-12T15:15:00Z,Cádiz CF,Sabadell FC,2.75,3.1,2.6,the-odds-api
 soccer_spain_segunda_division,2026-12-12T17:30:00Z,Oviedo,Real Sociedad B,1.95,3.55,4.2,the-odds-api
 soccer_spain_segunda_division,2026-12-12T20:00:00Z,Las Palmas,Celta Fortuna,1.61,4.2,5.2,the-odds-api
 soccer_spain_segunda_division,2026-12-13T13:00:00Z,SD Eibar,Sporting Gijón,1.75,3.6,4.5,the-odds-api
 soccer_spain_segunda_division,2026-12-13T15:15:00Z,Granada CF,Girona FC,2.8,3.3,2.5,the-odds-api
 soccer_spain_segunda_division,2026-12-13T17:30:00Z,Córdoba,CD Castellón,2.8,3.7,2.2,the-odds-api
-soccer_spain_segunda_division,2026-12-13T17:30:00Z,Mallorca,Burgos CF,1.61,3.8,5.5,the-odds-api
+soccer_spain_segunda_division,2026-12-13T17:30:00Z,Mallorca,Burgos CF,1.6,3.75,5.5,the-odds-api
 soccer_spain_segunda_division,2026-12-13T20:00:00Z,Real Valladolid CF,Tenerife,2.0,3.3,3.85,the-odds-api
 soccer_spain_segunda_division,2026-12-14T19:30:00Z,CD Eldense,Andorra CF,2.38,3.3,2.8,the-odds-api
-soccer_uefa_champs_league,2026-12-08T17:45:00Z,Viking FK,Feyenoord,2.26,4.2,3.05,the-odds-api
-soccer_uefa_champs_league,2026-12-08T17:45:00Z,Villarreal,Sabah FK,1.19,9.4,16.5,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,2.78,3.75,2.66,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,AS Roma,Sporting Lisbon,1.55,5.0,6.2,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,Aston Villa,Paris Saint Germain,3.7,4.0,2.06,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,Barcelona,Manchester City,2.02,4.6,3.45,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,1.21,8.8,15.5,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,2.06,4.4,3.4,the-odds-api
-soccer_uefa_champs_league,2026-12-08T20:00:00Z,Napoli,Club Brugge,1.87,4.4,4.1,the-odds-api
-soccer_uefa_champs_league,2026-12-09T17:45:00Z,Real Betis,Como,2.68,3.95,2.66,the-odds-api
-soccer_uefa_champs_league,2026-12-09T17:45:00Z,ŠK Slovan Bratislava,Shakhtar Donetsk,5.6,4.4,1.68,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,Arsenal,Real Madrid,2.24,4.1,3.1,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,2.56,4.1,2.72,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,LASK,Fenerbahce,2.92,4.0,2.38,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,Liverpool,Porto,1.53,5.0,6.6,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,PSV Eindhoven,Atlético Madrid,3.55,4.3,2.02,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,RC Lens,Bodø/Glimt,2.38,4.2,2.86,the-odds-api
-soccer_uefa_champs_league,2026-12-09T20:00:00Z,VfB Stuttgart,Lille,1.9,4.3,4.1,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T15:30:00Z,FC Kairat,Universitatea Craiova,3.15,3.25,2.45,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,FC Copenhagen,FC Lugano,1.85,3.8,4.1,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,FC Iberia 1999,Red Star Belgrade,6.6,4.7,1.53,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Getafe,Inter Club d'Escaldes,1.22,8.0,20.0,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,KuPS Kuopio,PFC CSKA Sofia,4.2,3.8,1.85,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Lincoln Red Imps FC,FC Midtjylland,8.8,5.75,1.36,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Riga FC,Atalanta BC,5.0,4.5,1.63,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,SC Freiburg,Panathinaikos FC,1.83,4.0,4.4,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,SK Brann,SC Braga,4.2,3.85,1.91,the-odds-api
+soccer_uefa_champs_league,2026-12-09T17:45:00Z,Real Betis,Como,2.64,3.95,2.7,the-odds-api
+soccer_uefa_champs_league,2026-12-09T17:45:00Z,ŠK Slovan Bratislava,Shakhtar Donetsk,5.4,4.2,1.71,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,Arsenal,Real Madrid,2.34,4.1,3.0,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,2.64,3.95,2.68,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,LASK,Fenerbahce,3.0,4.0,2.38,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,Liverpool,Porto,1.54,4.9,6.8,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,PSV Eindhoven,Atlético Madrid,3.95,4.2,1.93,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,RC Lens,Bodø/Glimt,2.56,4.0,2.76,the-odds-api
+soccer_uefa_champs_league,2026-12-09T20:00:00Z,VfB Stuttgart,Lille,2.04,4.0,3.8,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T15:30:00Z,FC Kairat,Universitatea Craiova,3.2,3.35,2.46,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,FC Copenhagen,FC Lugano,1.91,3.85,4.1,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,FC Iberia 1999,Red Star Belgrade,6.4,4.5,1.53,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Getafe,Inter Club d'Escaldes,1.2,7.8,20.0,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,KuPS Kuopio,PFC CSKA Sofia,4.3,3.9,1.85,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Lincoln Red Imps FC,FC Midtjylland,10.0,5.9,1.33,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Riga FC,Atalanta BC,5.3,4.6,1.64,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,SC Freiburg,Panathinaikos FC,1.83,3.95,4.4,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,SK Brann,SC Braga,4.3,3.9,1.91,the-odds-api
 soccer_uefa_europa_conference_league,2026-12-10T17:45:00Z,Trabzonspor,FK Jablonec,1.48,5.0,6.6,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,AGF Aarhus,FC Twente Enschede,4.5,4.1,1.85,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Brighton and Hove Albion,AS Monaco,1.55,4.8,6.4,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,FC Thun,Gent,3.75,3.9,2.0,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Hajduk Split,FC Nordsjaelland,2.28,3.6,3.0,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Hearts,FK Borac Banja Luka,1.51,4.9,6.4,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,KF Egnatia,FK Kauno Žalgiris,1.83,3.8,4.6,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,2.6,3.45,2.72,the-odds-api
-soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Sint Truiden,Ajax,3.7,3.85,2.05,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,AZ Alkmaar,SK Sturm Graz,1.41,5.6,8.0,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Anderlecht,TSG Hoffenheim,2.66,3.95,2.6,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,FC Ararat-Armenia,NEC Nijmegen,7.4,5.5,1.44,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Hapoel Be'er Sheva,Juventus,10.0,6.6,1.31,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Jagiellonia Białystok,Crystal Palace,4.9,4.33,1.72,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Marseille,Celta Vigo,2.46,3.5,3.15,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,NK Celje,Olympiakos Piraeus,6.6,4.6,1.57,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Omonoia FC,Celtic,3.25,3.95,2.2,the-odds-api
-soccer_uefa_europa_league,2026-12-10T17:45:00Z,Rennes,Dinamo Zagreb,1.79,4.1,4.5,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,AC Milan,Sunderland,1.8,4.0,4.9,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas JK,1.58,5.0,5.5,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Benfica,OFI Crete,1.15,11.0,21.0,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzeň,1.23,8.0,13.0,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Lech Poznań,Ferencváros TC,2.9,3.65,2.5,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Lyon,Union Saint-Gilloise,2.3,3.7,3.3,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,PFC Levski Sofia,Lillestrom,1.77,4.0,5.1,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Real Sociedad,Torreense,1.22,7.8,19.0,the-odds-api
-soccer_uefa_europa_league,2026-12-10T20:00:00Z,Salzburg,Sparta Prague,2.0,4.0,3.75,the-odds-api
-soccer_usa_mls,2026-12-12T23:30:00Z,New England Revolution,Charlotte FC,2.1,3.55,3.5,the-odds-api
-soccer_usa_mls,2026-12-13T02:00:00Z,Vancouver Whitecaps FC,St. Louis City SC,1.56,4.4,5.5,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,AGF Aarhus,FC Twente Enschede,3.7,3.65,2.12,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Brighton and Hove Albion,AS Monaco,1.53,4.9,6.4,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,FC Thun,Gent,3.8,3.9,2.0,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Hajduk Split,FC Nordsjaelland,2.32,3.65,3.05,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Hearts,FK Borac Banja Luka,1.47,5.0,7.6,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,KF Egnatia,FK Kauno Žalgiris,1.8,3.85,4.6,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,2.6,3.4,2.82,the-odds-api
+soccer_uefa_europa_conference_league,2026-12-10T20:00:00Z,Sint Truiden,Ajax,3.6,3.95,2.05,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,AZ Alkmaar,SK Sturm Graz,1.43,5.5,8.0,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Anderlecht,TSG Hoffenheim,2.72,3.95,2.56,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,FC Ararat-Armenia,NEC Nijmegen,7.4,5.6,1.45,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Hapoel Be'er Sheva,Juventus,11.49,6.6,1.3,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Jagiellonia Białystok,Crystal Palace,5.0,4.4,1.73,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Marseille,Celta Vigo,2.34,3.7,3.2,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,NK Celje,Olympiakos Piraeus,6.4,4.6,1.58,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Omonoia FC,Celtic,3.25,4.0,2.22,the-odds-api
+soccer_uefa_europa_league,2026-12-10T17:45:00Z,Rennes,Dinamo Zagreb,1.81,4.1,4.6,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,AC Milan,Sunderland,1.81,3.95,4.9,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas JK,1.53,5.1,6.0,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Benfica,OFI Crete,1.15,11.0,22.0,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzeň,1.28,7.2,12.0,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Lech Poznań,Ferencváros TC,2.92,3.6,2.52,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Lyon,Union Saint-Gilloise,2.4,3.6,3.2,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,PFC Levski Sofia,Lillestrom,1.76,3.9,5.1,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Real Sociedad,Torreense,1.17,9.8,20.0,the-odds-api
+soccer_uefa_europa_league,2026-12-10T20:00:00Z,Salzburg,Sparta Prague,2.05,4.0,3.75,the-odds-api
+soccer_usa_mls,2026-12-12T23:30:00Z,New England Revolution,Charlotte FC,2.1,3.65,3.5,the-odds-api
+soccer_usa_mls,2026-12-13T02:00:00Z,Vancouver Whitecaps FC,St. Louis City SC,1.56,4.5,5.6,the-odds-api
